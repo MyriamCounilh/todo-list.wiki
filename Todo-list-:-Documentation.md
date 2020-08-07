@@ -16,6 +16,6 @@ Une todo list (en Anglais), ou liste de tâches (en Français), permet d'ajouter
 
 ***
 
-_**Ajouter une tâche **_
+Ajouter une tâche
 
 Pour ajouter une tâche : 
