@@ -14,3 +14,8 @@ Une todo list (en Anglais), ou liste de tâches (en Français), permet d'ajouter
 * Supprimer une tâche
 * Tout effacer
 
+***
+
+_**Ajouter une tâche **_
+
+Pour ajouter une tâche : 
