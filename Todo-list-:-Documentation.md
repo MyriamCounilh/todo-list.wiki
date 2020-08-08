@@ -21,10 +21,15 @@ Pour ajouter une ou plusieurs tâches, il faut renseigner la tâche dans le cham
 
 **Voir ci-dessous comment faire :**
 
-  * ## [Renseigner la tâche dans le champ](https://projet8.myriamcounilh.fr/img/ajouterTache.png)
-  * ## [Ensuite vous pouvez appuyer sur entrer (touche de votre clavier)](https://projet8.myriamcounilh.fr/img/ajouterTacheValider.png)
-    Vous pouvez voir votre aperçu pour une tâche.
-  * ## [Voici l’aperçu, si vous rentrez plusieurs tâches.](https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png)
+  * ## Renseigner la tâche dans le champ.
+  ![Todo](https://projet8.myriamcounilh.fr/img/ajouterTache.png)
+
+  * ## Ensuite vous pouvez appuyer sur entrer (touche de votre clavier)
+  ![Todo](https://projet8.myriamcounilh.fr/img/ajouterTacheValider.png)
+    Voici l’aperçu de votre Todos, vous avez une première tâche à faire. 
+	
+  * ## Voici l’aperçu, si vous rentrez plusieurs tâches. 
+  ![Todo](https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png)
 
 ***
 
@@ -34,13 +39,23 @@ Pour modifier une tâche, mettez vous sur la tâche à modifier et double-clique
 Pour cette démonstration, je reprends mon exemple des 3 tâches, **Voir ci-dessous comment faire  :**
 
 ![Todo](https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png)
+
 > On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
 On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
 
-  * ## [double clique sur notre tâche](https://projet8.myriamcounilh.fr/img/modifierTache.png)
-  * ## [modifier par « Acheter du chocolat »](https://projet8.myriamcounilh.fr/img/modifierTacheValider.png)
-Ensuite vous pouvez appuyer sur entrer (touche de votre clavier). Nous pouvons voir nos 3 tâches dont notre tâche qui a été modifié.
-  * ## [vue des 3 tâches dont une modifiée](https://projet8.myriamcounilh.fr/img/modifierTacheFinal.png)
+
+
+> On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
+
+
+  * ## On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
+  ![Todo](https://projet8.myriamcounilh.fr/img/modifierTache.png)
+  
+  * ## Nous pouvons la modifier par « Acheter du chocolat »
+  ![Todo](https://projet8.myriamcounilh.fr/img/modifierTacheValider.png)
+  
+  * ## Ensuite vous pouvez appuyer sur entrer (touche de votre clavier). Nous pouvons voir nos 3 tâches dont notre tâche qui a été modifié.
+  ![Todo](https://projet8.myriamcounilh.fr/img/modifierTacheFinal.png)
 
 ***
 
@@ -51,40 +66,45 @@ Pour supprimer une tâche, il faut se positionner sur la tâche, une petite croi
 
 Nous allons supprimer la tâche « repeindre la clôture ».
 
-  * ## [on se positionne sur cette tâche](https://projet8.myriamcounilh.fr/img/suppTache.png)
-On va cliquer sur la croix rouge, afin de supprimer notre tâche.
-  * ## [tâche supprimée](https://projet8.myriamcounilh.fr/img/suppTacheFinal.png)
+  * ## Nous nous positionnons, sur la tâche souhaitez, une petite croix rouge apparaît.
+  ![Todo](https://projet8.myriamcounilh.fr/img/suppTache.png)
+  
+  * ## On va cliquer sur la croix rouge, afin de supprimer notre tâche.
+  ![Todo](https://projet8.myriamcounilh.fr/img/suppTacheFinal.png)
+  
 Nous constatons que notre tâche a été supprimé, et que nous sommes bien maintenant à 2 tâches.
 
 ***
 
 4. **Valider une tâche**
 Pour valider une tâche, il faut sélectionner la tâche en question, et cliquer sur le petit rond, « la checkbox» à gauche de la tâche.
-Voir ci-dessous comment faire 
 
-On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur cette tâche au niveau de la checkbox. 
+**Voir ci-dessous comment faire :**
 
-  * ## [validé tâche](https://projet8.myriamcounilh.fr/img/validerTache.png)
-  * ## [On clique sur le rond « la checkbox »](https://projet8.myriamcounilh.fr/img/validerTacheChex.png)
-  * ## [On peut voir nos 2 tâches, une à faire, et l’autre valider](https://projet8.myriamcounilh.fr/img/validerTacheFinal.png)
+  * ## On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur cette tâche au niveau de la checkbox. 
+ ![Todo](https://projet8.myriamcounilh.fr/img/validerTache.png)
+
+  * ## On clique sur le rond « la checkbox ».
+ ![Todo](https://projet8.myriamcounilh.fr/img/validerTacheChex.png)
+  
+  * ## On peut voir nos 2 tâches, une à faire, et l’autre valider.
+  ![Todo](https://projet8.myriamcounilh.fr/img/validerTacheFinal.png)
 
 ***
 
 5. **Les différentes vues**
 
-  **[La vue All](https://projet8.myriamcounilh.fr/img/vueAll.png)**: est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
-
-![Todo](https://projet8.myriamcounilh.fr/img/vueAll.png)
-
-
-  **[La vue Active](https://projet8.myriamcounilh.fr/img/vueActive.png)**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
-
-![Todo](https://projet8.myriamcounilh.fr/img/vueActiveFinal.png)
-
-
-  **[La vue Completed](https://projet8.myriamcounilh.fr/img/vueCompleted.png)**: sur cette vue, on peut voir les tâches que nous avons validées. 
-
-![Todo](https://projet8.myriamcounilh.fr/img/vueCompletedFinal.png)
+  **La vue All** : est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
+  ![Todo](https://projet8.myriamcounilh.fr/img/vueAll.png)
+  
+  **La vue Active**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
+  ![Todo](https://projet8.myriamcounilh.fr/img/vueActiveFinal.png)
+ 
+  **La vue Completed**:  
+  ![Todo](https://projet8.myriamcounilh.fr/img/vueCompleted.png)
+  
+  Sur cette vue, on peut voir les tâches que nous avons validées.
+  ![Todo](https://projet8.myriamcounilh.fr/img/vueCompletedFinal.png)
 
 ***
 
@@ -94,5 +114,8 @@ Le clear completed sert à effacer les tâches que nous avons déjà validées.
 ![Todo](https://projet8.myriamcounilh.fr/img/clear.png)
 > Une fois que nous cliquons sur Clear completed.
 
-  * ## [Dans la vue All, nous avons que la tâche à faire](https://projet8.myriamcounilh.fr/img/clearVueAll.png)
-  * ## [Dans la vue Completed, nous n’avons aucune tâche](https://projet8.myriamcounilh.fr/img/clearVueCompleted.png)
+  * ## La vue All: nous avons que la tâche à faire
+  ![Todo](https://projet8.myriamcounilh.fr/img/clearVueAll.png)
+  
+  * ## La vue Completed: nous n’avons aucune tâche
+  ![Todo](https://projet8.myriamcounilh.fr/img/clearVueCompleted.png)
