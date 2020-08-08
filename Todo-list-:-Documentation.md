@@ -30,3 +30,17 @@ Pour ajouter une ou plusieurs tâches, il faut renseigner la tâche dans le cham
 ***
 
 2. **Modifier une tâche**
+Pour modifier une tâche, mettez vous sur la tâche à modifier et double-cliquez dessus. Le texte sera modifiable, modifié le, et ensuite appuyer sur entrer (touche de votre clavier). 
+
+Pour cette démonstration, je reprends mon exemple des 3 tâches, **Voir ci-dessous comment faire  :**
+
+  * ## ![Todo](https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png)
+On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
+On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
+
+  * ## [double clique sur notre tâche](https://projet8.myriamcounilh.fr/img/modifierTache.png)
+  * ## [modifier par « Acheter du chocolat »](https://projet8.myriamcounilh.fr/img/modifierTacheValider.png)
+Ensuite vous pouvez appuyer sur entrer (touche de votre clavier). Nous pouvons voir nos 3 tâches dont notre tâche qui a été modifié.
+  * ## [vue des 3 tâches dont 1 modifié](https://projet8.myriamcounilh.fr/img/modifierTacheFinal.png)
+
+
