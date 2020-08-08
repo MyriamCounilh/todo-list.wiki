@@ -76,8 +76,10 @@ On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur
 
 ![Todo](https://projet8.myriamcounilh.fr/img/vueAll.png)
 
+
   **[La vue Active](https://projet8.myriamcounilh.fr/img/vueActive.png)**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
 ![Todo](https://projet8.myriamcounilh.fr/img/vueActiveFinal.png)
+
 
   **[La vue Completed](https://projet8.myriamcounilh.fr/img/vueCompleted.png)**: sur cette vue, on peut voir les tâches que nous avons validées. 
 ![Todo](https://projet8.myriamcounilh.fr/img/vueCompletedFinal.png)
