@@ -23,7 +23,6 @@ Pour ajouter une ou plusieurs tâches, il faut renseigner la tâche dans le cham
 
   * ## [Renseigner la tâche dans le champ](https://projet8.myriamcounilh.fr/img/ajouterTache.png)
   * ## [Ensuite vous pouvez appuyer sur entrer (touche de votre clavier)](https://projet8.myriamcounilh.fr/img/ajouterTacheValider.png)
- Voici l’aperçu de votre Todos, vous avez une première tâche à faire. 
   * ##[Voici l’aperçu, si vous rentrez plusieurs tâches.](https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png)
 
 
