@@ -72,11 +72,21 @@ On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur
 
 5. **Les différentes vues**
 
-> > **[La vue All](https://projet8.myriamcounilh.fr/img/vueAll.png)**: est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
+  **[La vue All](https://projet8.myriamcounilh.fr/img/vueAll.png)**: est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
 ![Todo](https://projet8.myriamcounilh.fr/img/vueAll.png)
 
-> > **[La vue Active](https://projet8.myriamcounilh.fr/img/vueActive.png)**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
+  **[La vue Active](https://projet8.myriamcounilh.fr/img/vueActive.png)**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
 ![Todo](https://projet8.myriamcounilh.fr/img/vueActiveFinal.png)
 
-> > **[La vue Completed](https://projet8.myriamcounilh.fr/img/vueCompleted.png)**: sur cette vue, on peut voir les tâches que nous avons validées. 
+  **[La vue Completed](https://projet8.myriamcounilh.fr/img/vueCompleted.png)**: sur cette vue, on peut voir les tâches que nous avons validées. 
 ![Todo](https://projet8.myriamcounilh.fr/img/vueCompletedFinal.png)
+
+***
+
+6.**Effacer « Clear completed »**
+Le clear completed sert à effacer les tâches que nous avons déjà validées.
+![Todo](https://projet8.myriamcounilh.fr/img/clear.png)
+Une fois que nous cliquons sur Clear completed.
+
+  * ## [Dans la vue All, nous avons que la tâche à faire](https://projet8.myriamcounilh.fr/img/clearVueAll.png)
+  * ## [Dans la vue Completed, nous n’avons aucune tâche](https://projet8.myriamcounilh.fr/img/clearVueCompleted.png)
