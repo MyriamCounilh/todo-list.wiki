@@ -22,4 +22,4 @@ Pour ajouter une ou plusieurs tâches, il faut renseigner la tâche dans le cham
 **Voir ci-dessous comment faire :**
 Renseigner la tâche dans le champ.
 
-[Renseigner la tâche](https://projet8.myriamcounilh.fr/img/ajouterTache.png)
+![Todo](https://projet8.myriamcounilh.fr/img/ajouterTache.png)
