@@ -34,7 +34,7 @@ Pour modifier une tâche, mettez vous sur la tâche à modifier et double-clique
 Pour cette démonstration, je reprends mon exemple des 3 tâches, **Voir ci-dessous comment faire  :**
 
 ![Todo](https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png)
-On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
+> On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
 On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
 
   * ## [double clique sur notre tâche](https://projet8.myriamcounilh.fr/img/modifierTache.png)
@@ -73,6 +73,7 @@ On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur
 5. **Les différentes vues**
 
   **[La vue All](https://projet8.myriamcounilh.fr/img/vueAll.png)**: est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
+
 ![Todo](https://projet8.myriamcounilh.fr/img/vueAll.png)
 
   **[La vue Active](https://projet8.myriamcounilh.fr/img/vueActive.png)**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
@@ -85,6 +86,7 @@ On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur
 
 6.**Effacer « Clear completed »**
 Le clear completed sert à effacer les tâches que nous avons déjà validées.
+
 ![Todo](https://projet8.myriamcounilh.fr/img/clear.png)
 > Une fois que nous cliquons sur Clear completed.
 
