@@ -52,7 +52,7 @@ Pour cette démonstration, je reprends mon exemple des 3 tâches, _voir ci-desso
   <img src="https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png"/>
  </p>
 
-* On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
+* On souhaite modifier la première tâche « Acheter de la glace », on va la remplacer par « Acheter du chocolat ». 
 On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
  <p align="center">
   <img src="https://projet8.myriamcounilh.fr/img/modifierTache.png"/>
@@ -94,7 +94,7 @@ Nous constatons que notre tâche a été supprimé, et que nous sommes bien main
 ***
 
 ## 4. Valider une tâche<a name="validate-todo"></a>
-Pour valider une tâche, il faut sélectionner la tâche en question, et cliquer sur le petit rond, « la checkbox» à gauche de la tâche.
+Pour valider une tâche, il faut sélectionner la tâche en question, et cliquer sur le petit rond, « la checkbox » à gauche de la tâche.
 
 _Voir ci-dessous comment faire :_
 
@@ -127,12 +127,7 @@ _Voir ci-dessous comment faire :_
 	<img src="https://projet8.myriamcounilh.fr/img/vueActiveFinal.png"/>
    </p> 
    
-**La vue Completed**:  
-   <p align="center">
-	<img src="https://projet8.myriamcounilh.fr/img/vueCompleted.png"/>
-   </p> 
-    
- * Sur cette vue, on peut voir les tâches validées.
+**La vue Completed**: sur cette vue, on peut voir les tâches validées.
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/vueCompletedFinal.png"/>
    </p> 
