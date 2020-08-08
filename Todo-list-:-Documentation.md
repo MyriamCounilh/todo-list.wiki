@@ -86,7 +86,7 @@ On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur
 6.**Effacer « Clear completed »**
 Le clear completed sert à effacer les tâches que nous avons déjà validées.
 ![Todo](https://projet8.myriamcounilh.fr/img/clear.png)
-Une fois que nous cliquons sur Clear completed.
+> Une fois que nous cliquons sur Clear completed.
 
   * ## [Dans la vue All, nous avons que la tâche à faire](https://projet8.myriamcounilh.fr/img/clearVueAll.png)
   * ## [Dans la vue Completed, nous n’avons aucune tâche](https://projet8.myriamcounilh.fr/img/clearVueCompleted.png)
