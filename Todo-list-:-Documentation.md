@@ -24,74 +24,71 @@ Pour ajouter une ou plusieurs tâches, il faut renseigner la tâche dans le cham
 
 _Voir ci-dessous comment faire :_
 
-   * Renseigner la tâche dans le champ.
-  <p align="center">
+* Renseigner la tâche dans le champ.
+ <p align="center">
     <img src="https://projet8.myriamcounilh.fr/img/ajouterTache.png"/>
   </p>
 
-  * Ensuite vous pouvez appuyer sur entrer (touche de votre clavier)
+* Ensuite vous pouvez appuyer sur entrer (touche de votre clavier)
   <p align="center">
    <img src="https://projet8.myriamcounilh.fr/img/ajouterTacheValider.png"/>
  </p>
-    Voici l’aperçu de votre Todos, vous avez une première tâche à faire. 
-	
-  * Voici l’aperçu, si vous rentrez plusieurs tâches. 
+ 
+ Voici l’aperçu de votre Todos, vous avez une première tâche à faire.
+ 
+* Voici l’aperçu, si vous rentrez plusieurs tâches. 
    <p align="center">
     <img src="https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png"/>
    </p>
 
 ***
 
-##  2. Modifier une tâche<a name="edit-todo"></a>
+## 2. Modifier une tâche<a name="edit-todo"></a>
 Pour modifier une tâche, mettez vous sur la tâche à modifier et double-cliquez dessus. Le texte sera modifiable, modifié le, et ensuite appuyer sur entrer (touche de votre clavier). 
 
-Pour cette démonstration, je reprends mon exemple des 3 tâches, _Voir ci-dessous comment faire  :_
+Pour cette démonstration, je reprends mon exemple des 3 tâches, _voir ci-dessous comment faire  :_
 
  <p align="center">
   <img src="https://projet8.myriamcounilh.fr/img/ajouterPlusieursTaches.png"/>
  </p>
 
-> On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
+* On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
 On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
+ <p align="center">
+  <img src="https://projet8.myriamcounilh.fr/img/modifierTache.png"/>
+ </p>
 
 
-> On souhaite modifier la première tâche Acheter de la glace, on va la remplacer par Acheter du chocolat. 
-
-
-  * On double clique sur notre tâche « Acheter de la glace », on constate que le champ est modifiable, et que nous pouvons écrire à l’intérieur. 
-   <p align="center">
-	<img src="(https://projet8.myriamcounilh.fr/img/modifierTache.png"/>
+* Nous pouvons la modifier par « Acheter du chocolat »
+  <p align="center">
+   <img src="https://projet8.myriamcounilh.fr/img/modifierTacheValider.png"/>
   </p>
   
-  * Nous pouvons la modifier par « Acheter du chocolat »
-   <p align="center">
-	<img src="https://projet8.myriamcounilh.fr/img/modifierTacheValider.png"/>
-  </p> 
-  
-  * Ensuite vous pouvez appuyer sur entrer (touche de votre clavier). Nous pouvons voir nos 3 tâches dont notre tâche qui a été modifié.
+
+* Ensuite vous pouvez appuyer sur entrer (touche de votre clavier). Nous pouvons voir nos 3 tâches dont notre tâche qui a été modifié.
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/modifierTacheFinal.png"/>
   </p> 
   
-
 ***
 
-##  3. Supprimer une tâche<a name="remove-todo"></a>
+## 3. Supprimer une tâche<a name="remove-todo"></a>
 Pour supprimer une tâche, il faut se positionner sur la tâche, une petite croix rouge apparait. Nous cliquons sur la croix, et notre tâche est supprimée.
 
 _Voir ci-dessous comment faire :_
 
 Nous allons supprimer la tâche « repeindre la clôture ».
 
-  * Nous nous positionnons, sur la tâche souhaitez, une petite croix rouge apparaît.
+* Nous nous positionnons, sur la tâche souhaitez, une petite croix rouge apparaît.
   <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/suppTache.png"/>
   </p> 
   
-  * On va cliquer sur la croix rouge, afin de supprimer notre tâche.
+* On va cliquer sur la croix rouge, afin de supprimer notre tâche.
   <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/suppTacheFinal.png"/>
   </p> 
+  
 Nous constatons que notre tâche a été supprimé, et que nous sommes bien maintenant à 2 tâches.
 
 ***
@@ -101,60 +98,60 @@ Pour valider une tâche, il faut sélectionner la tâche en question, et cliquer
 
 _Voir ci-dessous comment faire :_
 
-  * On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur cette tâche au niveau de la checkbox. 
+* On va valider la tâche « Acheter du chocolat », lorsque nous nous mettons sur cette tâche au niveau de la checkbox. 
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/validerTache.png"/>
    </p> 
  
-  * On clique sur le rond « la checkbox ».
+* On clique sur le rond « la checkbox ».
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/validerTacheChex.png"/>
    </p> 
   
-  * On peut voir nos 2 tâches, une à faire, et l’autre valider.
+* On peut voir nos 2 tâches (1 tâche à faire, et 1 tâche à valider).
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/validerTacheFinal.png"/>
    </p> 
 
 ***
 
-##  5. Les différentes vues<a name="vues-todo"></a>
+## 5. Les différentes vues<a name="vues-todo"></a>
 
-  **La vue All** : est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
+**La vue All** : est la vue que nous voyons par défaut. On peut voir nos tâches à faire, et nos tâches validées.
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/vueAll.png"/>
    </p> 
   
-  **La vue Active**: sur cette vue, nous voyons, les tâches qui nous reste à faire. 
+**La vue Active**: sur cette vue, on peut voir les tâches qui nous reste à faire. 
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/vueActiveFinal.png"/>
    </p> 
    
-  **La vue Completed**:  
+**La vue Completed**:  
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/vueCompleted.png"/>
    </p> 
     
-  Sur cette vue, on peut voir les tâches que nous avons validées.
+ * Sur cette vue, on peut voir les tâches validées.
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/vueCompletedFinal.png"/>
    </p> 
  
 ***
 
-##  6. Effacer « Clear completed »<a name="clear-todo"></a>
+## 6. Effacer « Clear completed »<a name="clear-todo"></a>
 Le clear completed sert à effacer les tâches que nous avons déjà validées.
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/clear.png"/>
    </p>
-> Une fois que nous cliquons sur Clear completed.
+Une fois que nous cliquons sur Clear completed.
 
-  * La vue All: nous avons que la tâche à faire
+* La vue All: nous avons que la tâche à faire
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/clearVueAll.png"/>
    </p>
     
-  * La vue Completed: nous n’avons aucune tâche
+* La vue Completed: nous n’avons aucune tâche
    <p align="center">
 	<img src="https://projet8.myriamcounilh.fr/img/clearVueCompleted.png"/>
    </p>
